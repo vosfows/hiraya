@@ -2,6 +2,8 @@
 
 All photography used in this project is sourced from **Wikimedia Commons** and **English Wikipedia** media files under open licenses (CC0, CC BY, CC BY-SA, or Public Domain). Every image was downloaded, resized, and converted locally to `.webp` inside `public/images/`.
 
+No AI-generated images were used. The master landscape (`banaue-master.webp` and ridge-masked `banaue-ridge-cutout.webp`) depicts the Batad/Banaue Rice Terraces in Ifugao, Philippines.
+
 | Local File | Title | Author | License | Source |
 | --- | --- | --- | --- | --- |
 | `/images/banaue-master.webp` | Batad Rice Terraces after the rain.JPG | Cid Jacobo | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces_after_the_rain.JPG) |
@@ -49,7 +51,6 @@ All photography used in this project is sourced from **Wikimedia Commons** and *
 | `/images/food-turon.webp` | Turon_na_Saging.jpg | Herbertkikoy | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turon_na_Saging.jpg) |
 | `/images/food-ube-halaya.webp` | Ube_halaya,_Filipino_dessert.jpg | Lokalpedia | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ube_halaya,_Filipino_dessert.jpg) |
 | `/images/food-ukoy.webp` | Ukoy_(shrimp_fritters)_from_Vigan,_Philippines.jpg | jojo nicdao | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ukoy_(shrimp_fritters)_from_Vigan,_Philippines.jpg) |
-| `/images/gallery-candles.webp` | Buddhist_flag_sky_lantern.jpg | Josephite 25 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Buddhist_flag_sky_lantern.jpg) |
 | `/images/gallery-rice-stalks.webp` | Batad rice terraces in Ifugao.jpg | Ericmontalban | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Batad_rice_terraces_in_Ifugao.jpg) |
 | `/images/gallery-terrace-sun.webp` | Batad Rice Terraces - different angle - Adrian Simionov.jpg | Adi.simionov | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces_-_different_angle_-_Adrian_Simionov.jpg) |
 | `/images/gallery-weaving.webp` | Abaca weaving in Banton.JPG | Lawrence Ruiz | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abaca_weaving_in_Banton.JPG) |

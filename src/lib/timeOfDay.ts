@@ -110,7 +110,7 @@ const KEYFRAMES: Keyframe[] = [
     clockMinutes: 420,
     phaseLabel: "Sunrise",
     phaseId: "sunrise",
-    navTheme: "light",
+    navTheme: "dark",
     skyZenith: [86, 125, 138],
     skyMid: [180, 196, 178],
     skyHorizon: [242, 211, 162],
@@ -135,8 +135,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: 0,
     terraceWarmOverlay: [230, 190, 132],
     terraceWarmAlpha: 0.18,
-    cameraScale: 1.04,
-    cameraShiftY: -1.5,
+    cameraScale: 1.015,
+    cameraShiftY: -0.4,
   },
   {
     // 30% - Late Morning / 10:00 AM
@@ -169,8 +169,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: 0,
     terraceWarmOverlay: [114, 134, 74],
     terraceWarmAlpha: 0.08,
-    cameraScale: 1.07,
-    cameraShiftY: -2.5,
+    cameraScale: 1.03,
+    cameraShiftY: -0.8,
   },
   {
     // 45% - Afternoon / 2:00 PM
@@ -203,8 +203,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: -2,
     terraceWarmOverlay: [230, 175, 105],
     terraceWarmAlpha: 0.12,
-    cameraScale: 1.09,
-    cameraShiftY: -3.2,
+    cameraScale: 1.04,
+    cameraShiftY: -1.1,
   },
   {
     // 60% - Golden Hour / 5:00 PM
@@ -229,7 +229,7 @@ const KEYFRAMES: Keyframe[] = [
     lanternIntensity: 0.28,
     fireflyIntensity: 0.0,
     smokeOpacity: 0.24,
-    valleyLights: 0.08,
+    valleyLights: 0.16,
     terraceBrightness: 0.96,
     terraceSaturate: 1.18,
     terraceSepia: 0.24,
@@ -237,8 +237,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: -6,
     terraceWarmOverlay: [214, 163, 84],
     terraceWarmAlpha: 0.32,
-    cameraScale: 1.12,
-    cameraShiftY: -4.0,
+    cameraScale: 1.05,
+    cameraShiftY: -1.5,
   },
   {
     // 75% - Sunset / 6:00 PM
@@ -263,7 +263,7 @@ const KEYFRAMES: Keyframe[] = [
     lanternIntensity: 0.62,
     fireflyIntensity: 0.2,
     smokeOpacity: 0.42,
-    valleyLights: 0.45,
+    valleyLights: 0.58,
     terraceBrightness: 0.72,
     terraceSaturate: 1.12,
     terraceSepia: 0.28,
@@ -271,8 +271,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: -12,
     terraceWarmOverlay: [184, 102, 66],
     terraceWarmAlpha: 0.4,
-    cameraScale: 1.14,
-    cameraShiftY: -4.8,
+    cameraScale: 1.058,
+    cameraShiftY: -1.8,
   },
   {
     // 88% - Blue Hour / 6:30 PM
@@ -297,7 +297,7 @@ const KEYFRAMES: Keyframe[] = [
     lanternIntensity: 0.88,
     fireflyIntensity: 0.72,
     smokeOpacity: 0.6,
-    valleyLights: 0.85,
+    valleyLights: 0.88,
     terraceBrightness: 0.44,
     terraceSaturate: 0.78,
     terraceSepia: 0.12,
@@ -305,8 +305,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: 8,
     terraceWarmOverlay: [26, 42, 74],
     terraceWarmAlpha: 0.56,
-    cameraScale: 1.15,
-    cameraShiftY: -5.2,
+    cameraScale: 1.064,
+    cameraShiftY: -2.0,
   },
   {
     // 95%–100% - Evening / 7:30 PM
@@ -339,8 +339,8 @@ const KEYFRAMES: Keyframe[] = [
     terraceHueRotate: 10,
     terraceWarmOverlay: [16, 28, 44],
     terraceWarmAlpha: 0.68,
-    cameraScale: 1.16,
-    cameraShiftY: -5.6,
+    cameraScale: 1.07,
+    cameraShiftY: -2.2,
   },
 ];
 

@@ -10,13 +10,13 @@ export interface SectionAnchor {
 
 const DEFAULT_ANCHORS: SectionAnchor[] = [
   { id: "hero", progress: 0.0 },
-  { id: "our-story", progress: 0.16 },
-  { id: "experience", progress: 0.32 },
-  { id: "menu", progress: 0.46 },
-  { id: "harvest", progress: 0.57 },
-  { id: "golden-hour", progress: 0.66 },
-  { id: "sunset-evening", progress: 0.80 },
-  { id: "gallery", progress: 0.93 },
+  { id: "our-story", progress: 0.15 },
+  { id: "experience", progress: 0.30 },
+  { id: "menu", progress: 0.45 },
+  { id: "harvest", progress: 0.54 },
+  { id: "golden-hour", progress: 0.60 },
+  { id: "sunset-evening", progress: 0.75 },
+  { id: "gallery", progress: 0.94 },
   { id: "reservation", progress: 0.97 },
   { id: "visit-us", progress: 1.0 },
 ];

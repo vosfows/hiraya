@@ -114,7 +114,7 @@ export function SunsetToEveningSection() {
           style={{ opacity: 0 }}
         >
           <p className="label-eyebrow mb-6 text-lantern-gold/90">
-            06 / Nightfall · 07:30 PM
+            06 / Nightfall
           </p>
           <h2 className="font-serif text-[clamp(2.6rem,6vw,5.4rem)] font-light leading-[1.06] text-lantern-gold drop-shadow-[0_6px_30px_rgba(10,18,28,0.72)]">
             As the mountains fall silent,

@@ -78,7 +78,7 @@ export function MenuSection() {
       id="menu"
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setHoveredDish(null)}
-      className="paper-surface relative z-10 overflow-hidden px-5 py-28 text-midnight-forest sm:px-8 sm:py-36 lg:px-14"
+      className="paper-surface relative z-10 overflow-hidden px-5 py-24 pb-28 text-midnight-forest sm:px-8 sm:py-28 lg:px-14 lg:pr-20"
     >
       {/* Subtle contour watermark */}
       <svg
@@ -140,7 +140,7 @@ export function MenuSection() {
         </div>
 
         {/* All 7 categories displayed editorially (no tabs) */}
-        <div className="mt-20 space-y-28 sm:space-y-32">
+        <div className="mt-16 space-y-20 sm:space-y-24">
           {MENU_CATEGORIES.map((category, catIdx) => {
             const imageLeft = catIdx % 2 === 1;
             return (
@@ -194,7 +194,7 @@ export function MenuSection() {
                     {category.dishes.map((dish) => {
                       const isExpandedMobile = mobileExpandedId === dish.id;
                       return (
-                        <div key={dish.id} className="py-5">
+                        <div key={dish.id} className="py-4">
                           <button
                             type="button"
                             onMouseEnter={() => canHover && setHoveredDish(dish)}

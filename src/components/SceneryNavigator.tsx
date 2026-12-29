@@ -11,11 +11,13 @@ export function SceneryNavigator() {
   const [activeIdx, setActiveIdx] = useState(0);
   const [progress, setProgress] = useState(0);
   const [isLightInk, setIsLightInk] = useState(false);
+  const [inEditorial, setInEditorial] = useState(false);
 
   useEffect(() => {
     const unsub = scrollStore.subscribe((p) => {
       setProgress(p);
       setIsLightInk(getAtmosphereState(p).navTheme === "light");
+      setInEditorial(p >= 0.14 && p <= 0.59);
       let best = 0;
       let bestDist = Infinity;
       SCENERY_STOPS.forEach((stop, i) => {
@@ -42,7 +44,9 @@ export function SceneryNavigator() {
   return (
     <nav
       aria-label="Scenery time-of-day navigator"
-      className="fixed right-4 top-1/2 z-40 hidden -translate-y-1/2 flex-col items-center gap-3 md:flex lg:right-6"
+      className={`fixed right-3 top-1/2 z-40 hidden -translate-y-1/2 flex-col items-center gap-3 transition-opacity duration-500 md:flex lg:right-4 ${
+        inEditorial ? "opacity-45 hover:opacity-100" : "opacity-100"
+      }`}
     >
       <div
         className={`relative flex flex-col items-center gap-4 border py-3.5 px-2 backdrop-blur-sm transition-colors duration-500 ${

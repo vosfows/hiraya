@@ -95,7 +95,7 @@ export function GallerySection() {
   return (
     <section
       id="gallery"
-      className="relative z-10 bg-midnight-forest/94 px-5 py-28 text-mist-white sm:px-8 sm:py-36 lg:px-14"
+      className="relative z-10 bg-midnight-forest px-5 py-28 pb-32 text-mist-white sm:px-8 sm:py-32 lg:px-14 lg:pr-20"
     >
       <div className="mx-auto max-w-[1380px]">
         <div className="mb-16 flex flex-col justify-between gap-6 border-b border-mist-white/15 pb-10 sm:flex-row sm:items-end">

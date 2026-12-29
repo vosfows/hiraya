@@ -158,7 +158,7 @@ export function ExperienceSection() {
     <section
       id="experience"
       ref={sectionRef}
-      className="relative z-10 flex min-h-screen flex-col justify-center overflow-hidden bg-forest-green/82 py-24 text-mist-white backdrop-blur-[2px] lg:py-0"
+      className="relative z-10 flex min-h-screen flex-col justify-center overflow-hidden bg-forest-green py-24 text-mist-white lg:py-0"
     >
       {/* Header row */}
       <div className="mx-auto mb-10 flex w-full max-w-[1440px] flex-col gap-3 px-5 sm:px-8 lg:mb-12 lg:flex-row lg:items-end lg:justify-between lg:px-14">
@@ -199,7 +199,7 @@ export function ExperienceSection() {
           {PANELS.map((panel) => (
             <article
               key={panel.num}
-              className="group relative flex w-[86vw] shrink-0 snap-center flex-col justify-between overflow-hidden bg-midnight-forest/65 sm:w-[78vw] lg:grid lg:h-[62vh] lg:w-[75vw] lg:grid-cols-12"
+              className="group relative flex w-[86vw] shrink-0 snap-center flex-col justify-between overflow-hidden bg-midnight-forest sm:w-[78vw] lg:grid lg:h-[62vh] lg:w-[75vw] lg:grid-cols-12"
             >
               <div className="relative h-[300px] overflow-hidden sm:h-[360px] lg:col-span-8 lg:h-full">
                 {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -110,7 +110,7 @@ export function StorySection() {
     <section
       id="our-story"
       ref={sectionRef}
-      className="relative z-10 overflow-hidden bg-gradient-to-b from-mist-white/75 via-[#ebe7da]/78 to-[#dce3d6]/76 px-5 py-28 text-midnight-forest backdrop-blur-[2px] sm:px-8 sm:py-36 lg:px-14"
+      className="relative z-10 overflow-hidden bg-[#f1eee4] px-5 py-28 pb-32 text-midnight-forest sm:px-8 sm:py-36 lg:px-14 lg:pr-20"
     >
       {/* Decorative self-drawing terrace contours */}
       <svg

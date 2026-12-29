@@ -14,7 +14,7 @@ export function FooterSection() {
   return (
     <footer
       id="visit-us"
-      className="relative z-10 overflow-hidden bg-gradient-to-b from-midnight-forest/65 via-[#0d1917]/94 to-[#08100f] px-5 pt-24 pb-20 text-mist-white sm:px-8 sm:pt-32 lg:px-14"
+      className="relative z-10 overflow-hidden bg-gradient-to-b from-midnight-forest/55 via-[#0b1514]/88 to-[#070d0c] px-5 pt-24 pb-28 text-mist-white sm:px-8 sm:pt-32 lg:px-14 lg:pr-20"
     >
       <div className="mx-auto max-w-[1380px]">
         {/* Closing poetic statement */}

@@ -16,25 +16,27 @@ export function GoldenHourSection() {
       const total = Math.max(1, el.offsetHeight - window.innerHeight);
       const local = Math.max(0, Math.min(1, -rect.top / total));
 
-      // First headline visible 0.08..0.55, second headline rises 0.45..0.95
+      // Clean sequential crossfade: first fades out completely before second appears
       const o1 =
-        local < 0.1
-          ? local / 0.1
-          : local < 0.55
+        local < 0.08
+          ? Math.min(1, local / 0.08)
+          : local < 0.36
           ? 1
-          : Math.max(0, 1 - (local - 0.55) / 0.25);
+          : Math.max(0, 1 - (local - 0.36) / 0.14);
       const o2 =
-        local < 0.42
+        local < 0.54
           ? 0
-          : Math.min(1, (local - 0.42) / 0.22);
+          : Math.min(1, (local - 0.54) / 0.16);
 
       if (firstRef.current) {
         firstRef.current.style.opacity = o1.toFixed(3);
-        firstRef.current.style.transform = `translate3d(0, ${((1 - o1) * 24 - Math.max(0, local - 0.55) * 32).toFixed(1)}px, 0)`;
+        firstRef.current.style.transform = `translate3d(0, ${((1 - o1) * 20).toFixed(1)}px, 0)`;
+        firstRef.current.style.pointerEvents = o1 > 0.35 ? "auto" : "none";
       }
       if (secondRef.current) {
         secondRef.current.style.opacity = o2.toFixed(3);
-        secondRef.current.style.transform = `translate3d(0, ${((1 - o2) * 30).toFixed(1)}px, 0)`;
+        secondRef.current.style.transform = `translate3d(0, ${((1 - o2) * 22).toFixed(1)}px, 0)`;
+        secondRef.current.style.pointerEvents = o2 > 0.35 ? "auto" : "none";
       }
     };
 
@@ -50,20 +52,22 @@ export function GoldenHourSection() {
       className="relative z-10 min-h-[210vh]"
       aria-label="Golden Hour — The Signature Experience"
     >
-      {/* Sticky transparent stage letting the live Banaue sunset landscape breathe */}
       <div className="sticky top-0 flex h-screen flex-col items-center justify-center px-5 text-center sm:px-8">
         {/* Soft vignette for legible golden typography without covering the terraces */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(16,30,27,0.38)_0%,rgba(16,30,27,0.08)_60%,transparent_100%)]"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_46%,rgba(16,24,22,0.48)_0%,rgba(16,24,22,0.14)_58%,transparent_100%)]"
         />
 
-        <div className="relative flex max-w-4xl flex-col items-center">
-          <div ref={firstRef} className="will-change-transform">
+        <div className="relative h-64 w-full max-w-4xl">
+          <div
+            ref={firstRef}
+            className="absolute inset-0 flex flex-col items-center justify-center will-change-transform"
+          >
             <p className="label-eyebrow mb-5 text-lantern-gold">
               05 / Golden Hour · 05:00 PM
             </p>
-            <h2 className="font-serif text-[clamp(2.9rem,7vw,6.4rem)] font-light leading-[1.0] text-mist-white drop-shadow-[0_4px_24px_rgba(16,30,27,0.5)]">
+            <h2 className="font-serif text-[clamp(2.9rem,6.8vw,6.2rem)] font-light leading-[1.0] text-mist-white drop-shadow-[0_6px_26px_rgba(10,18,16,0.65)]">
               Some Moments
               <br />
               <span className="italic text-lantern-gold">Deserve to Last.</span>
@@ -72,10 +76,13 @@ export function GoldenHourSection() {
 
           <div
             ref={secondRef}
-            className="mt-10 flex flex-col items-center will-change-transform"
-            style={{ opacity: 0 }}
+            className="absolute inset-0 flex flex-col items-center justify-center will-change-transform"
+            style={{ opacity: 0, pointerEvents: "none" }}
           >
-            <p className="font-serif text-2xl italic tracking-wide text-warm-amber sm:text-3xl">
+            <p className="label-eyebrow mb-4 text-lantern-gold/90">
+              Golden Hour · Banaue, Ifugao
+            </p>
+            <p className="font-serif text-[clamp(2.4rem,5.2vw,4.4rem)] font-light italic tracking-wide text-warm-amber drop-shadow-[0_4px_22px_rgba(10,18,16,0.72)]">
               Stay for the Sunset.
             </p>
             <button
@@ -84,7 +91,7 @@ export function GoldenHourSection() {
                 scrollStore.scrollToTarget("#reservation", { duration: 2.0 })
               }
               data-cursor="Reserve"
-              className="mt-8 border border-lantern-gold/80 bg-midnight-forest/35 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.24em] text-lantern-gold backdrop-blur-sm transition-all duration-300 hover:bg-harvest-gold hover:text-midnight-forest"
+              className="mt-8 border border-lantern-gold/85 bg-midnight-forest/60 px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.24em] text-lantern-gold backdrop-blur-sm transition-all duration-300 hover:bg-harvest-gold hover:text-midnight-forest"
             >
               Reserve Sunset Dining
             </button>
